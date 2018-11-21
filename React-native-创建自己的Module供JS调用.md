@@ -111,7 +111,7 @@ export default class App extends Component<Props> {
 }
 
 ### 调用效果图
-![]()
+![](https://github.com/xxinjun/ReactUiModule/blob/master/android/app/src/main/assets/WechatIMG3665.png)
 
 ### 到此我们就实现了JS调用我们自定义Module的所有工作，例子比较简单大家可以自己根据上述步骤一步步操作，相信在创建的过程中会有自己的体会和收获。其间有什么建议或疑问欢迎和我们互动交流
 
